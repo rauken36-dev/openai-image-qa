@@ -4,8 +4,6 @@
 
 - Added `examples/README.md` with practical usage recipes (OCR, receipts,
   agent integration, batch processing).
-- Added GitHub Actions workflow running the offline unit tests on
-  Python 3.10–3.12.
 - Added MIT license and contributing guide.
 
 ## 0.1.0 — 2026-12-16

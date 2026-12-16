@@ -1,6 +1,5 @@
 # openai-image-qa
 
-[![tests](https://github.com/rauken36-dev/openai-image-qa/actions/workflows/tests.yml/badge.svg)](https://github.com/rauken36-dev/openai-image-qa/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 A tiny command-line tool that asks a question about an image using the
